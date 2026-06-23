@@ -1,0 +1,190 @@
+# Policy Simulation Logic
+
+## Overview
+
+A parameter-driven financial model was developed to evaluate the potential financial impact of proposed Business Class travel policy changes.
+
+The model enables leadership to test multiple policy scenarios without redesigning the underlying data structure.
+
+---
+
+## Objective
+
+Estimate the incremental annual travel cost associated with expanding Business Class eligibility for long-haul travel.
+
+The simulation framework supports:
+
+* Policy evaluation
+* Cost forecasting
+* Budget impact analysis
+* Scenario comparison
+
+---
+
+## Model Inputs
+
+### Governed Travel Dataset
+
+Input records include:
+
+* Ticket ID
+* Origin
+* Destination
+* Flight Duration
+* Travel Cost
+* Currency
+* Traveler Category
+
+---
+
+### Policy Parameters
+
+#### Eligibility Threshold
+
+Minimum flight duration required for Business Class eligibility.
+
+Examples:
+
+* 6 Hours
+* 8 Hours
+* 10 Hours
+
+---
+
+#### Upgrade Cost Assumption
+
+Estimated incremental cost associated with upgrading from Economy to Business Class.
+
+Examples:
+
+* 25% Increase
+* 50% Increase
+* 75% Increase
+
+---
+
+#### Eligible Population
+
+Percentage of eligible travelers expected to utilize the policy.
+
+Examples:
+
+* 50%
+* 75%
+* 100%
+
+---
+
+## Simulation Process
+
+### Step 1: Classify Travel Activity
+
+Travel records are grouped into duration categories.
+
+Example:
+
+| Flight Duration | Category         |
+| --------------- | ---------------- |
+| 4 Hours         | Not Eligible     |
+| 7 Hours         | Review Threshold |
+| 11 Hours        | Eligible         |
+
+---
+
+### Step 2: Identify Eligible Travel
+
+Apply policy thresholds to determine eligible travel activity.
+
+Example:
+
+Policy Threshold = 8 Hours
+
+Result:
+
+* 4 Hour Flight → Not Eligible
+* 7 Hour Flight → Not Eligible
+* 11 Hour Flight → Eligible
+
+---
+
+### Step 3: Apply Upgrade Assumptions
+
+For eligible travel records:
+
+Incremental Cost = Travel Cost × Upgrade Factor
+
+Example:
+
+Current Cost = $2,000
+
+Upgrade Factor = 50%
+
+Incremental Cost = $1,000
+
+Adjusted Cost = $3,000
+
+---
+
+### Step 4: Aggregate Enterprise Impact
+
+The model calculates:
+
+* Eligible Travel Volume
+* Total Eligible Spend
+* Incremental Upgrade Cost
+* Estimated Annual Cost Exposure
+
+---
+
+### Step 5: Scenario Comparison
+
+Multiple policy options can be evaluated simultaneously.
+
+Example:
+
+| Scenario | Threshold | Upgrade Factor |
+| -------- | --------- | -------------- |
+| A        | 10 Hours  | 25%            |
+| B        | 8 Hours   | 50%            |
+| C        | 6 Hours   | 75%            |
+
+---
+
+## Model Outputs
+
+### Executive Metrics
+
+* Eligible Flights
+* Eligible Travelers
+* Incremental Annual Spend
+* Budget Impact
+* Cost Sensitivity Analysis
+
+---
+
+## Example Decision Framework
+
+Leadership can evaluate:
+
+### Conservative Policy
+
+* Higher eligibility threshold
+* Lower cost impact
+
+### Moderate Policy
+
+* Balanced eligibility
+* Moderate cost impact
+
+### Expanded Policy
+
+* Broad eligibility population
+* Higher annual spend
+
+---
+
+## Business Value
+
+The simulation framework transformed governed travel data into actionable financial insights, allowing leadership to evaluate policy alternatives using consistent assumptions, validated data, and repeatable analytical processes.
+
+The model provides a scalable foundation for future travel policy analysis, budget planning, and strategic cost governance initiatives.
