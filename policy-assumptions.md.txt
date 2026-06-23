@@ -1,0 +1,31 @@
+# Executive Summary
+
+## Overview
+
+Leadership requested an evaluation of proposed Business Class travel policy changes. Existing travel data contained quality, completeness, and structural issues that limited confidence in cost projections.
+
+A travel cost governance and policy simulation framework was developed to transform raw travel records into a governed financial dataset capable of supporting executive decision-making.
+
+## Solution Delivered
+
+The project combined:
+
+* Automated data collection
+* Data quality remediation
+* Governance controls
+* Power Query transformation processes
+* Scenario-based financial modeling
+
+## Key Results
+
+* Governed 2,069+ annual travel legs
+* Reduced duplicate cost attribution risk
+* Improved data completeness through structured remediation
+* Standardized travel records for analysis
+* Enabled rapid policy scenario evaluation
+
+## Business Value
+
+The framework provided leadership with reliable financial information to evaluate travel policy alternatives before implementation.
+
+The solution established a repeatable governance model that can support future travel policy assessments and broader travel cost management initiatives.

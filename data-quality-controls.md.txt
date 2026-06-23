@@ -1,0 +1,72 @@
+# Data Quality Controls
+
+## Objective
+
+Ensure travel data is complete, accurate, and suitable for executive decision-making.
+
+## Validation Controls
+
+### Missing Duration Check
+
+Purpose:
+
+Identify travel records missing flight duration information.
+
+Action:
+
+Flag records for enrichment and remediation.
+
+---
+
+### Duplicate Ticket Validation
+
+Purpose:
+
+Detect duplicate cost attribution across connected travel segments.
+
+Action:
+
+Reconstruct ticket-level relationships and remove duplicate exposure.
+
+---
+
+### Currency Standardization
+
+Purpose:
+
+Ensure costs are analyzed using consistent financial assumptions.
+
+Action:
+
+Normalize currency values and reporting structures.
+
+---
+
+### Geographic Standardization
+
+Purpose:
+
+Create consistent location reporting.
+
+Action:
+
+Normalize airport, city, and country information.
+
+---
+
+### Completeness Review
+
+Purpose:
+
+Identify records missing critical analytical fields.
+
+Action:
+
+Flag records for remediation before inclusion in modeling.
+
+## Expected Outcomes
+
+* Higher data completeness
+* Reduced reporting risk
+* Reliable policy simulation inputs
+* Improved analytical consistency

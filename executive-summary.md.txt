@@ -1,0 +1,52 @@
+# Policy Assumptions
+
+## Purpose
+
+Document assumptions used within the travel policy simulation model.
+
+## Eligibility Logic
+
+Business Class eligibility is determined using configurable flight-duration thresholds.
+
+Example:
+
+* Less than 6 hours = Not Eligible
+* 6–8 hours = Review Threshold
+* Greater than 8 hours = Eligible
+
+## Upgrade Assumptions
+
+The model applies configurable upgrade cost factors to eligible travel activity.
+
+Parameters can be adjusted without redesigning the model.
+
+## Scenario Examples
+
+### Scenario A
+
+* 8-hour eligibility threshold
+* Conservative upgrade assumptions
+
+### Scenario B
+
+* 6-hour eligibility threshold
+* Moderate upgrade assumptions
+
+### Scenario C
+
+* Expanded eligibility population
+* Aggressive upgrade assumptions
+
+## Outputs
+
+* Eligible travel volume
+* Incremental spend
+* Annual cost exposure
+* Budget impact
+
+## Modeling Principles
+
+* Transparent assumptions
+* Repeatable calculations
+* Flexible scenario testing
+* Executive decision support
