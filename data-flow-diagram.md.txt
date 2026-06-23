@@ -1,0 +1,96 @@
+# Data Flow Diagram
+
+## High-Level Data Flow
+
+Travel Reporting Sources
+│
+├── Flight Itineraries
+├── Ticket Costs
+├── Traveler Information
+├── Geographic Data
+└── Currency Information
+
+↓
+
+Power Automate Ingestion
+
+↓
+
+Raw Travel Dataset
+
+↓
+
+Data Quality Controls
+
+├── Missing Duration Validation
+├── Currency Standardization
+├── Geographic Standardization
+└── Duplicate Ticket Detection
+
+↓
+
+Data Enrichment Layer
+
+├── Flight Duration Research
+└── Missing Data Remediation
+
+↓
+
+Power Query ETL Framework
+
+├── Cleansing
+├── Normalization
+├── Transformation
+└── Aggregation
+
+↓
+
+Governed Travel Dataset
+
+↓
+
+Policy Simulation Engine
+
+├── Eligibility Rules
+├── Duration Thresholds
+├── Upgrade Assumptions
+├── Cost Calculations
+└── Scenario Analysis
+
+↓
+
+Executive Reporting
+
+↓
+
+Leadership Decision Support
+
+---
+
+## Core Data Objects
+
+### Raw Travel Records
+
+* Traveler
+* Origin
+* Destination
+* Ticket Cost
+* Currency
+* Flight Duration
+
+### Governed Travel Dataset
+
+* Ticket ID
+* Standardized Route
+* Normalized Cost
+* Flight Duration
+* Eligibility Category
+* Validation Status
+
+### Policy Simulation Output
+
+* Eligible Flights
+* Incremental Upgrade Cost
+* Annual Cost Exposure
+* Scenario Results
+* Budget Impact

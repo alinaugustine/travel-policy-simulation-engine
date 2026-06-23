@@ -1,0 +1,108 @@
+# Solution Architecture
+
+## High-Level Architecture
+
+Travel Data Sources
+↓
+Power Automate Data Ingestion
+↓
+Data Validation & Quality Controls
+↓
+Power Query Transformation Engine
+↓
+Governed Travel Dataset
+↓
+Policy Simulation Model
+↓
+Executive Reporting & Scenario Analysis
+
+---
+
+## Detailed Workflow
+
+### 1. Data Collection
+
+Travel records were collected from enterprise travel reporting sources and consolidated into a centralized dataset for analysis.
+
+Inputs included:
+
+* Flight itineraries
+* Ticket costs
+* Traveler information
+* Geographic data
+* Currency information
+
+↓
+
+### 2. Data Governance & Quality Controls
+
+Implemented governance procedures to identify and remediate:
+
+* Duplicate ticket attribution
+* Missing flight duration data
+* Inconsistent location naming conventions
+* Currency standardization issues
+* Incomplete travel records
+
+↓
+
+### 3. Data Enrichment
+
+Missing flight duration information was researched and appended to the dataset to support eligibility calculations and policy analysis.
+
+↓
+
+### 4. ETL Transformation Layer
+
+Power Query transformations were used to:
+
+* Clean raw travel records
+* Normalize geographic data
+* Standardize currencies
+* Reconstruct ticket-level travel structures
+* Prepare analytical datasets
+
+↓
+
+### 5. Policy Simulation Engine
+
+A parameter-driven financial model was developed to:
+
+* Define Business Class eligibility thresholds
+* Segment travel activity by duration
+* Apply upgrade assumptions
+* Calculate incremental travel costs
+* Aggregate enterprise-wide financial impact
+
+↓
+
+### 6. Executive Reporting
+
+Simulation outputs were summarized into decision-support reporting that enabled leadership to evaluate:
+
+* Policy alternatives
+* Budget impact
+* Cost sensitivity
+* Enterprise-wide financial exposure
+
+---
+
+## Architecture Diagram
+
+Travel Records
+↓
+Data Collection
+↓
+Governance Controls
+↓
+Data Enrichment
+↓
+Power Query ETL
+↓
+Governed Travel Dataset
+↓
+Policy Simulation Engine
+↓
+Executive Reporting
+↓
+Leadership Decision Making

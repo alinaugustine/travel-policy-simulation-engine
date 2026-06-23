@@ -1,0 +1,102 @@
+# Current State vs Future State
+
+## Current State
+
+Travel Data Sources
+
+↓
+
+Manual Data Collection
+
+↓
+
+Multiple File Formats
+
+↓
+
+Missing Flight Duration Data
+
+↓
+
+Inconsistent Geographic Information
+
+↓
+
+Mixed Currency Records
+
+↓
+
+Duplicate Ticket Cost Attribution
+
+↓
+
+Manual Analysis
+
+↓
+
+Potentially Inflated Cost Estimates
+
+↓
+
+Leadership Decision Making
+
+### Challenges
+
+* 2,069+ annual travel legs requiring review
+* Missing and incomplete travel records
+* Duplicate cost exposure from multi-leg tickets
+* Time-consuming data preparation
+* Limited confidence in policy cost projections
+* High manual effort for scenario analysis
+
+---
+
+## Future State
+
+Travel Data Sources
+
+↓
+
+Automated Data Collection
+
+↓
+
+Data Governance Controls
+
+↓
+
+Data Validation Framework
+
+↓
+
+Data Enrichment Process
+
+↓
+
+Power Query Transformation Layer
+
+↓
+
+Governed Travel Dataset
+
+↓
+
+Policy Simulation Engine
+
+↓
+
+Executive Reporting
+
+↓
+
+Leadership Decision Making
+
+### Benefits
+
+* Standardized travel data structure
+* Improved data completeness
+* Reduced duplicate cost attribution risk
+* Repeatable policy evaluation process
+* Faster scenario modeling
+* Decision-grade financial reporting
+* Scalable framework for future policy assessments
